@@ -24,5 +24,11 @@ Mijn doel is om makkelijk te vinden voorbeelden van de verschillende werkvormen 
 Op 14 Oktober 2022 lever ik een goede pagina waar studenten de voorbeelden van werkvormen kunnen inkijken op.
 
 ## Randvoorwaarden
-- De site is responsive
-- De huisstijl van Visual Thinking word aangehouden
+- Responsive (Mobile Friendly)
+- Huisstijl van Visual Thinking
+- Prototype / Content in Figma
+
+## Gebruikers
+De gebruikers van Visual Thinking zijn studenten en docenten van het HBO.
+
+## Relatie met andere projecten
