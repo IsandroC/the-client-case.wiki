@@ -32,3 +32,4 @@ Op 14 Oktober 2022 lever ik een goede pagina waar studenten de voorbeelden van w
 De gebruikers van Visual Thinking zijn studenten en docenten van het HBO.
 
 ## Relatie met andere projecten
+In dit project worden er tegelijk door andere studenten and verschillende user stories gewerkt.
