@@ -1,4 +1,4 @@
-Hier zijn de schetsen die ik heb gemaakt tijdens de ontwerpfase:
+## Analoge schetsen:
 
 <details>
 <summary> Schetsen </summary>
@@ -9,7 +9,7 @@ Hier zijn de schetsen die ik heb gemaakt tijdens de ontwerpfase:
 3. <img src="https://user-images.githubusercontent.com/112857131/194025723-cf5d2600-7b5c-4a93-8610-a3eb0c80fc88.jpg" width="40%"> <img src="https://user-images.githubusercontent.com/112857131/194025734-a970452d-cd63-4415-81d7-5cdc5d9e7f43.JPG" width="40%">
 </details>
 
-Ik heb ook een ontwerp gemaakt in Figma:
+## Ontwerp in Figma:
 
 <details>
 <summary> Definietieve otwerp </summary>
