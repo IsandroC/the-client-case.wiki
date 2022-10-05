@@ -1,6 +1,6 @@
 Hier zijn de schetsen die ik heb gemaakt tijdens de ontwerpfase:
 
-<summary> <img src="https://user-images.githubusercontent.com/112857131/194024738-32a81341-67e6-45cc-b880-598993155536.JPG" width="40%"> <summary/>
+1. <img src="https://user-images.githubusercontent.com/112857131/194024738-32a81341-67e6-45cc-b880-598993155536.JPG" width="40%">
 
 2. <img src="https://user-images.githubusercontent.com/112857131/194025081-101ac36c-e595-48b2-8ae0-ee3fd2a7dd62.JPG" width="40%"> <img src="https://user-images.githubusercontent.com/112857131/194025277-747e4c16-2a02-41ba-b776-c27593072649.JPG" width="40%">
 
