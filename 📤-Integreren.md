@@ -1,1 +1,1 @@
-TBA
+Met github desktop heb ik mijn code kunnen pushen naar de repo. Ook heb ik met github mijn site live gemaakt met de volgende link: 
