@@ -1,3 +1,5 @@
+Tijdens het ontwerpen heb ik een paar analoge schetsen gemaakt en een ontwerp in figma. Tijdens deze fase heb ik me vooral gehouden aan het voorbeeld dat we hebben gekregen van de opdracht gever.
+
 ## Analoge schetsen:
 
 <details>
