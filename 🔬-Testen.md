@@ -1,1 +1,1 @@
-TBA
+Voor het testen van de site heb ik gebruik gemaakt van "Inspect element" in de webbrowser en "Live Server" exstensie in visual code studio met deze extensie kan ik live mijn aanpassingen aan de site bekijken.
