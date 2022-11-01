@@ -1,1 +1,1 @@
-Met github desktop heb ik mijn code kunnen pushen naar de repo. Ook heb ik met github mijn site live gemaakt met de volgende link: 
+Met github desktop heb ik mijn code kunnen pushen naar de repo. Ook heb ik met github mijn site live gemaakt met de volgende link: [isandroc.github.io/the-client-case/](https://isandroc.github.io/the-client-case/)
